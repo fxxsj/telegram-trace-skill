@@ -1,0 +1,8 @@
+interface:
+  display_name: "Telegram Trace"
+  short_description: "Analyze, export, and visualize Telegram chats"
+  brand_color: "#26A5E4"
+  default_prompt: "Use $telegram-trace to analyze my Telegram Desktop export and generate a dashboard."
+
+policy:
+  allow_implicit_invocation: true
